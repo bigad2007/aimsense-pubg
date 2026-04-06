@@ -12,6 +12,11 @@
 * 🇯🇵 [日本語](#-aimsense--pubg-感度分析ツール)
 
 ---
+아래 링크로 바로 접속해서 사용할 수 있어요. 아무것도 설치 안 해도 됩니다.
+
+```
+https://bigad2007.github.io/aimsense-pubg/
+```
 
 # 🇰🇷 AimSense — PUBG 감도 분석기
 
